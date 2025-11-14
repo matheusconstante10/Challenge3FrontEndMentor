@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: hsl(0, 0%, 95%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#main {
+    display: flex;
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    .car-card {
+        padding: 3rem;
+        width: 250px;
+
+        .car-card-header {
+
+            .title {
+                font-family: "Big Shoulders";
+                font-size: 3rem;
+                font-weight: 500;
+
+                color: white;
+            }
+
+            img {
+                margin-bottom: 50px;
+            }
+        }
+
+        .car-card-body {
+
+            margin-block: 35px 115px;
+            line-height: 1.7rem;
+
+            font-family: "Lexend Deca";
+
+            color: hsla(0, 0%, 100%, 0.75);
+        }
+
+        .car-card-footer {
+            font-family: "Lexend Deca";
+
+            .button {
+                display: inline-block;
+
+                padding: 1rem 2rem;
+
+                border: solid white;
+                background-color: white;
+
+                border-radius: 30px;
+
+                transition: 0.3s;
+
+                &:hover {
+                    background-color: transparent;
+                    color: white;
+                }
+            }
+        }
+    }
+
+    #sedans {
+        background-color: hsl(31, 77%, 52%);
+
+        .car-card-footer .button {
+            color: hsl(31, 77%, 52%);
+
+            &:hover {
+                color: white;
+                cursor: pointer;
+            }
+        }
+    }
+
+    #suvs {
+        background-color: hsl(184, 100%, 22%);
+
+        .car-card-footer .button {
+            color: hsl(184, 100%, 22%);
+
+            &:hover {
+                color: white;
+                cursor: pointer;
+            }
+        }
+    }
+
+    #luxury {
+        background-color: hsl(179, 100%, 13%);
+
+        .car-card-footer .button {
+            color: hsl(179, 100%, 13%);
+
+            &:hover {
+                color: white;
+                cursor: pointer;
+            }
+        }
+    }
+
+}
+
+
+@media (max-width: 1037px) {
+    #main {
+        margin-block: 100px;
+        justify-content: center;
+        flex-direction: column;
+
+        .car-card .car-card-body {
+            margin-bottom: 30px;
+        }
+
+        #sedans {
+            border-radius: 15px 15px 0px 0px;
+        }
+
+        #luxury {
+            border-radius: 0px 0px 15px 15px;
+        }
+    }
+}
